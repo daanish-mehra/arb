@@ -1,6 +1,7 @@
 package com.arbitrage;
 
 import java.util.concurrent.CountDownLatch;
+import java.util.function.Consumer;
 
 public class Main {
 
@@ -20,11 +21,16 @@ public class Main {
             server.broadcastOpportunity(opp);
         });
 
-        PolymarketClient polymarket = new PolymarketClient();
-        polymarket.setUpdateCallback(data -> {
+        Consumer<MarketData> onMarketData = data -> {
             engine.updateMarketData(data);
             server.broadcastMarketData(data);
-        });
+        };
+
+        PolymarketClient polymarket = new PolymarketClient();
+        polymarket.setUpdateCallback(onMarketData);
+
+        KalshiClient kalshi = new KalshiClient();
+        kalshi.setUpdateCallback(onMarketData);
 
         server.start();
 
@@ -35,12 +41,16 @@ public class Main {
             return;
         }
 
+        System.out.println("Connecting to Kalshi...");
+        kalshi.connect();
+
         System.out.println("Running. WebSocket server on port " + wsPort + ". Press Ctrl+C to stop.");
 
         CountDownLatch shutdownLatch = new CountDownLatch(1);
         Runtime.getRuntime().addShutdownHook(new Thread(() -> {
             System.out.println("\nShutting down...");
             polymarket.disconnect();
+            kalshi.disconnect();
             try {
                 server.stop();
             } catch (InterruptedException e) {
