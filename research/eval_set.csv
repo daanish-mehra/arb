@@ -1,0 +1,17 @@
+kind,label,poly_title,poly_close,kalshi_title,kalshi_close
+live_neg,0,"Will Bitcoin hit $150k by December 31, 2026?",2026-12-31,"Bitcoin price on Aug 6, 2026?",2026-08-06
+live_neg,0,"Will Ethereum reach $3,000 by December 31, 2026?",2026-12-31,"Ethereum price at Aug 6, 2026 at 5pm EDT?",2026-08-06
+live_neg,0,"Macron out by December 31, 2026?",2026-12-31,"Santos vs Macara Winner?",2026-08-16
+live_neg,0,"Will the next UK election be called by December 31, 2026?",2026-12-31,"Bitcoin price range on Aug 6, 2026?",2026-08-06
+live_neg,0,"Ukraine election called by December 31, 2026?",2026-12-31,"Vasco da Gama vs Olimpia Winner?",2026-08-16
+synthetic_pos,1,"Will Bitcoin hit $150k by December 31, 2026?",2026-12-31,"Bitcoin above $150,000 on Dec 31, 2026?",2026-12-31
+synthetic_pos,1,"Will Ethereum reach $3,000 by December 31, 2026?",2026-12-31,"Ethereum above $3,000 on Dec 31, 2026?",2026-12-31
+synthetic_pos,1,"Will Solana reach $140 by December 31, 2026?",2026-12-31,"Solana above $140 on Dec 31, 2026?",2026-12-31
+synthetic_pos,1,"US government shutdown by December 31, 2026?",2026-12-31,"Government shutdown before Dec 31, 2026?",2026-12-31
+synthetic_pos,1,"Will Trump win the 2028 US Presidential Election?",2028-11-07,"2028 US Presidential Election winner Trump?",2028-11-07
+synthetic_neg,0,"Will Ethereum reach $3,000 by December 31, 2026?",2026-12-31,"Ethereum above $2,000 on Dec 31, 2026?",2026-12-31
+synthetic_neg,0,"Will Solana reach $140 by December 31, 2026?",2026-12-31,"Solana above $100 on Dec 31, 2026?",2026-12-31
+synthetic_neg,0,"Will Bitcoin hit $150k by December 31, 2026?",2026-12-31,"Will Bitcoin hit $150k by December 31, 2027?",2027-12-31
+synthetic_neg,0,"Will Ethereum reach $3,000 by December 31, 2026?",2026-12-31,"Solana above $140 on Dec 31, 2026?",2026-12-31
+hard_pos,1,"Will the Fed cut interest rates in 2026?",2026-12-31,"FOMC decreases target rate this year?",2026-12-31
+hard_pos,1,"Will Bitcoin hit $150k by December 31, 2026?",2026-12-31,"BTC to close above 150k end of year 2026?",2026-12-31
